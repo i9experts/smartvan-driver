@@ -6,7 +6,7 @@ part of 'trip_tracking.dart';
 // RiverpodGenerator
 // **************************************************************************
 
-String _$tripTrackingHash() => r'4a6711daadd4bfe4a70137ea8b0ab543e3556a31';
+String _$tripTrackingHash() => r'de85a58b4081eb1d99a0ccb8cb9c47e7ea4bb8e4';
 
 /// Owns everything that must keep running for the whole trip — GPS stream,
 /// Android foreground service, Socket.IO connection — independent of which
